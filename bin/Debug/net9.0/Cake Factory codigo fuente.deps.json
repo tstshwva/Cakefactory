@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Cake Factory codigo fuente/1.0.0": {
+        "runtime": {
+          "Cake Factory codigo fuente.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Cake Factory codigo fuente/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

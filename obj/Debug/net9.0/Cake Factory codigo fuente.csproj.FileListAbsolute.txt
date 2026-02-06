@@ -1,0 +1,14 @@
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\bin\Debug\net9.0\Cake Factory codigo fuente.exe
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\bin\Debug\net9.0\Cake Factory codigo fuente.deps.json
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\bin\Debug\net9.0\Cake Factory codigo fuente.runtimeconfig.json
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\bin\Debug\net9.0\Cake Factory codigo fuente.dll
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\bin\Debug\net9.0\Cake Factory codigo fuente.pdb
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\obj\Debug\net9.0\Cake Factory codigo fuente.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\obj\Debug\net9.0\Cake Factory codigo fuente.AssemblyInfoInputs.cache
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\obj\Debug\net9.0\Cake Factory codigo fuente.AssemblyInfo.cs
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\obj\Debug\net9.0\Cake Factory codigo fuente.csproj.CoreCompileInputs.cache
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\obj\Debug\net9.0\Cake Factory codigo fuente.dll
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\obj\Debug\net9.0\refint\Cake Factory codigo fuente.dll
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\obj\Debug\net9.0\Cake Factory codigo fuente.pdb
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\obj\Debug\net9.0\Cake Factory codigo fuente.genruntimeconfig.cache
+C:\Users\Reyca\Documents\Cake Factory codigo fuente\obj\Debug\net9.0\ref\Cake Factory codigo fuente.dll
